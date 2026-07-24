@@ -21,7 +21,7 @@ namespace Api.Persistence.Repositories
             this.dbContext = dbContext;
         }
 
-        private DbSet<T> Table { get => dbContext.Set<T>();}     
+        private DbSet<T> Table { get => dbContext.Set<T>(); }     
 
         public async Task<IList<T>> GetAllAsync(Expression<Func<T, bool>>? predicate = null, Func<IQueryable<T>, IIncludableQueryable<T, object>>? include = null, Func<IQueryable<T>, IOrderedQueryable<T>>? orderBy = null, bool enableTracking = false)
         {
