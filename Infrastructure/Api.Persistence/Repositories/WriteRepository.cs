@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Api.Persistence
+namespace Api.Persistence.Repositories
 {
-    internal class testpr
+    public class WriteRepository
     {
     }
 }
