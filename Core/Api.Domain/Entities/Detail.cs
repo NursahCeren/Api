@@ -27,7 +27,8 @@ namespace Api.Domain.Entities
         public required int CategoryId { get; set; }
 
         public Category Category { get; set; }
-
-
+        public int Id { get; set; }
+        public DateTime CreatedDate { get; set; }
+        public bool IsDeleted { get; set; }
     }
 }
